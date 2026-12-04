@@ -1,6 +1,6 @@
 ## 👋 Hi there!
 
-I'm **preeshboyswag** and I build things for fun: web projects, tools and emulators. The projects you'll find on this profile are things I made to learn, to make my life easier, or just because I wanted to see if I could. Hopefully they're useful to you as well!
+I'm **kurexi** and I build things for fun: web projects, tools and emulators. The projects you'll find on this profile are things I made to learn, to make my life easier, or just because I wanted to see if I could. Hopefully they're useful to you as well!
 
 - To see my main projects, check my github profile.
 - To contact me, open an issue on one of my repositories or reach me through Discord (preeshboyswag).
