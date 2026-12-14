@@ -9,8 +9,10 @@ I'm still learning, so I may be slow to respond. Please keep that in mind when o
 
 ### Projects
 
-- [**emuland**](https://github.com/plagieur/emuland) • A Game Boy / Game Boy Color emulator written in Rust, with its own desktop interface, save states and link cable support.
-- [**placeholder**](https://google.com) • placeholder.
+- [**dbyd**](https://github.com/plagieur/dbyd) • A Rust desktop Discord client for using Discord as a bot, with chat, DMs and voice support.
+- [**discord-clear-dms**](https://github.com/plagieur/discord-clear-dms) • A small Python tool to close DMs and leave group DMs.
+- [**emuland**](https://github.com/plagieur/emuland) • A Game Boy and Game Boy Color emulator written in Rust, with a desktop interface, save states and link cable support.
+- [**Skribbl**](https://github.com/plagieur/skribbl) • A Rust pixel-art editor with AI-assisted drawing and image-to-pixel-art conversion.
 
 ### Stats
 
